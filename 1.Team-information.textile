@@ -1,4 +1,4 @@
 |Sl.no| Name of the student | Roll No | Contact No |
-
-|  1. | Vidya Revanakar      | 1740    | 8310874616 |
-|  2. | Vaishnavi Mardi      | 1729    | 8792345196 |
+|     |                     |         |            |
+|  1. | Vidya Revanakar     | 1740    | 8310874616 |
+|  2. | Vaishnavi Mardi     | 1729    | 8792345196 |
