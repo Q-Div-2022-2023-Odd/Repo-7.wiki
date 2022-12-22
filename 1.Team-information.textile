@@ -1,4 +1,3 @@
 |Sl.no| Name of the student | Roll No | 
-|_____|_____________________|_________|
 |  1. | Vidya Revanakar     | 1740    |
 |  2. | Vaishnavi Mardi     | 1729    |
