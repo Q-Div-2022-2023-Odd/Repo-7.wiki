@@ -1,0 +1,24 @@
+**Need statement:**
+
+Design a automatic nut and bolt sorter machine which is able to sort nuts and bolts according to their respective sizes. It should be portable , light weight and user friendly and model should not exceed 4000.
+ 
+
+*1.1 Question and answer*
+
+|Sl.No|     Questions     |   Answer   | Objective/Function/Constraint   |
+|  1. |What should be the size of the model?                  |Dimensions: 3ft X 2ft X 3ft          |   Constraint |
+|  2.|What should be the duration of model working?           |Minimum 1 hr                         |  Constraint  |
+|  3.|What are the things you need to separate via model?     |Nuts and bolts |  Function |
+|4.|What should be the size of the nuts?|1cm and 2cm|  Constraint |
+|5.|What should be the size of the bolts?|2cm and 3cm|Constraint|
+|6.|What should be the weight of the machine| Light weight| Objective |
+|7.| Should the machine be automatic or manual?|Automatic| Objective |
+|8.| should the machine be fixed or portable?| Portable | Function|
+|9.|Should the machine be user friendly? | Yes  |Objective |
+|10.|Whether the machine should work on battery or electrical supply?|Work on battery| Objective |
+|11.| What should be the budget of the model?| 4000 rupees | Constraint |
+|12.| Do you need your model to be eco friendly?|Yes| Objective|
+|13.| What should be the minimum voltage of the battery?|10 V | Constraint|
+|14.|What else specialization you need ? |Should indicate number of nuts and bolts?|Function|
+|15.|What should be the warranty of the machine |1 year|Constraint |
+|16.|What all materials should be used in the model?| Wood, metals and fibre| Objective |
