@@ -25,6 +25,27 @@
 |7|Motor type |Stepper|Combo |Servo| DC Motor |
 
 
+*D.Generated concepts*
+
+_Concept.1_
+
+![WhatsApp Image 2022-12-23 at 15 16 07](https://user-images.githubusercontent.com/119668280/209314822-ef5fdb97-653c-48d0-a914-91e86ddeb69b.jpg)
+
+_Concept.2_
+
+![WhatsApp Image 2022-12-23 at 15 20 44](https://user-images.githubusercontent.com/119668280/209315199-91b9413c-96c0-40ce-984b-9fbccb1dda93.jpg)
+
+_Concept.3_
+
+![WhatsApp Image 2022-12-23 at 15 20 26](https://user-images.githubusercontent.com/119668280/209315384-8ae063ba-f57a-4c74-8fa4-31843d86b1c8.jpg)
+
+
+
+
+
+
+
+
 
 
 
