@@ -15,9 +15,9 @@ _Design a semiautomatic nuts and bolts sorter machine which is able to sort nuts
 |7.| Should the machine be automatic or manual?|Semiautomatic| Objective |
 |8.| should the machine be fixed or portable?| Portable | Objective|
 |9.|Should the machine be user friendly? | Yes  |Objective |
-|10.|In which way power should be supplied to the machine?|Adapter| Objective |
+|10.|In which way power should be supplied to the machine?|Adopter| Objective |
 |11.| What should be the budget of the model?| 4000 rupees | Constraint |
-|12.|What else specialization you need ? |Should indicate number of nuts and bolts|Function|
+|12.|What else specialization you need ? |Should indicate number of nuts and bolts| Function|
 |13.|What all materials should be used in the model?| Acrylic and foam sheet| Objective |
 
 
@@ -28,12 +28,12 @@ _Design a semiautomatic nuts and bolts sorter machine which is able to sort nuts
 |2.| Machine should be semiautomatic|
 |3.| Machine should be portable |
 |4.| Machine should be user friendly |
-|5.| Machine should work on adapter |
+|5.| Machine should work on adopter |
 
 
 *Problem definition version 3.1:-*
 
-_Design a semiautomatic nuts and bolts sorting machine which is portable, user friendly and should work on adapter._
+_Design a semiautomatic nuts and bolts sorting machine which is portable, user friendly and should work on adopter._
 
 *3.3 Identifying constraints*
 
