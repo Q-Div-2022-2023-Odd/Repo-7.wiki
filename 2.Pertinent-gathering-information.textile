@@ -4,4 +4,6 @@ Table 1 Information collected by various sources
 |     | Electronics /Mechanical |                                 |                                |
 |1.|   DC motor | It converts electrical energy into mechanical energy|https://youtu.be/0Vmengo2Xw0|
 |2.| Photoelectric sensor | Detects passing / counting |https://youtu.be/BWLArHi-my4|
-|3.|LED light | Indicates completion of process| https://youtube.com/shorts/-0q_eNHWyQc?feature=share|
+|3.|LED light | Indicates completion of process| https://youtu.be/NUR9tebFDRc|
+|4.| Battery| Stores chemical energy and converts it into electrical energy|https://youtu.be/9OVtk6G2TnQ|
+|5.|Switch | Turn off/on |https://youtu.be/I7CYfIXF8OY|
