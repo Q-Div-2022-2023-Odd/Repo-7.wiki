@@ -6,12 +6,12 @@ _Design a semiautomatic nuts and bolts sorter machine which is able to sort nuts
 *3.1 Question and answer*
 
 |Sl.No|     Questions     |   Answer   | Objective/Function/Constraint   |
-|  1. |What should be the size of the model?                  |Dimensions: 3ft X 2ft X 3ft          |   Constraint |
-|  2.|What should be the duration of model working?           |Minimum 1 hr                         |  Constraint  |
-|  3.|What are the things you need to separate via model?     |Nuts and bolts |  Function |
-|4.|What should be the size of the nuts?|1cm and 2cm|  Constraint |
-|5.|What should be the size of the bolts?|2cm and 3cm|Constraint|
-|6.|What should be the weight of the machine| Light weight| Objective |
+|  1. |What should be the size of the model?                  |Dimensions: 1ft x 1ft x 1ft         |   Constraint |
+|  2.|What should be the duration of model working?           |Minimum 4 hrs                         |  Constraint  |
+|  3.|What are the things you need to separate via model?     |Nuts and bolts | Objective |
+|4.|What should be the size of the nuts?|5mm and 10mm|  Constraint |
+|5.|What should be the size of the bolts?|10mm and 20mm|Constraint|
+|6.|What should be the weight of the machine| 3kg to 4kg| Constraint |
 |7.| Should the machine be automatic or manual?|Semiautomatic| Objective |
 |8.| should the machine be fixed or portable?| Portable | Objective|
 |9.|Should the machine be user friendly? | Yes  |Objective |
@@ -21,7 +21,7 @@ _Design a semiautomatic nuts and bolts sorter machine which is able to sort nuts
 |13.| What should be the minimum voltage of the battery?|10 V | Constraint|
 |14.|What else specialization you need ? |Should indicate number of nuts and bolts?|Function|
 |15.|What should be the warranty of the machine | Minimum 1 year|Constraint |
-|16.|What all materials should be used in the model?| Wood, metals and fibre| Objective |
+|16.|What all materials should be used in the model?| Acrylic and foam sheet| Objective |
 
 
 *3.2 Basic survey and requirements*
