@@ -1,4 +1,4 @@
-Table 1 Information collected by various sources
+*Table 1.Information collected by various sources*
 
 |SL.NO| Components or parts used |Mechanisms / Working priciple identified| Links|
 |     | Electronics /Mechanical |                                 |                                |
@@ -7,3 +7,7 @@ Table 1 Information collected by various sources
 |3.|LED light | Indicates completion of process| https://youtu.be/NUR9tebFDRc|
 |4.| Battery| Stores chemical energy and converts it into electrical energy|https://youtu.be/9OVtk6G2TnQ|
 |5.|Switch | Turn off/on |https://youtu.be/I7CYfIXF8OY|
+|6.|Slider-crank mechanism| Converts rotational motion into straight line motion|https://youtube.com/shorts/RFaLPuKkyAE?feature=share|
+|7.|Rack and pinion gear| Converts rotational motion into linear motion|https://youtube.com/shorts/-RK_iuu6-Dg?feature=share|
+|8.|Chain drive mechanism| Uses chains to transfer power from one place to another|https://youtube.com/shorts/MsCYaTDbZsI?feature=share|
+|9.|Adapter | Supplies power to the machine|
