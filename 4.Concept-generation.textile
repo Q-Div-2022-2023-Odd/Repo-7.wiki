@@ -10,7 +10,7 @@
 2.5 : Establishing means - Morphological chart
 
 |SL.NO| Sub functions | Mean 1|Mean 2| Mean 3|Mean 4|
-|1|Movements|Slider|Convey belt| Roller conveyer| Pneumatic conveyer|
+|1|Movements|Slider|Conveyer belt| Roller conveyer| Pneumatic conveyer|
 |2|Outer surface |Wood | Steel|  Iron| Fibre |
 |3|Detector|IR sensor| Photoelectric| Ultra sonic |Proximity sensor |
 |4|Power supply| Electricity |Generator | Battery |Solar |
