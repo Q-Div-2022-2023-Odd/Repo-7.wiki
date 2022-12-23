@@ -1,4 +1,7 @@
 Table 1 Information collected by various sources
 
 |SL.NO| Components or parts used |Mechanisms / Working priciple identified| Links|
-|  1  |                          |                                        |        |
+|     | Electronics /Mechanical |                                 |                                |
+|1.|   DC motor | It converts electrical energy into mechanical energy|https://youtu.be/0Vmengo2Xw0|
+|2.| Photoelectric sensor | Detects passing / counting |https://youtu.be/BWLArHi-my4|
+|3.|LED light | Indicates completion of process| https://youtube.com/shorts/-0q_eNHWyQc?feature=share|
