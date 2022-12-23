@@ -1,4 +1,4 @@
-2.1:List of functions
+*A.List of functions*
 
 |SL.NO|    Name of the function|
 |  1 | Sort the nuts and bolts|
@@ -6,6 +6,12 @@
 |  3 | Indicate that process has been completed to the user|
 |  4 | Indicate number of nuts seperated|
 |  5 | Indicate number of bolts seperated|
+
+
+*B.Function Tree*
+
+
+
 
 2.5 : Establishing means - Morphological chart
 
