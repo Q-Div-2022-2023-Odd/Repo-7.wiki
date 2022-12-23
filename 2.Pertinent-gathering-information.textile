@@ -1,0 +1,4 @@
+Table 1 Information collected by various sources
+
+|SL.NO| Components or parts used |Mechanisms / Working priciple identified| Links|
+|  1  |                          |                                        |        |
