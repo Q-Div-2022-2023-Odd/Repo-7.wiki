@@ -33,7 +33,7 @@ _Design a semiautomatic nuts and bolts sorter machine which is able to sort nuts
 
 *Problem definition version 3.1:-*
 
-_Design a semiautomatic nuts and bolts sorting machine which is light weight ,portable, user friendly, eco-friendly and should work on battery._
+_Design a semiautomatic nuts and bolts sorting machine which is portable, user friendly and should work on adapter._
 
 *3.3 Identifying constraints*
 
@@ -41,13 +41,13 @@ _Design a semiautomatic nuts and bolts sorting machine which is light weight ,po
 |1.| Dimensions: 1ft x 1ft x 1ft|
 |2.| Duration of working - Min 4 hrs|
 |3.| Size of the nuts |
-|4.| size of the bolts |
+|4.| Size of the bolts |
 |5.| Budget of the model should be within 4000|
 |6.| Weight of the machine|
 
 *Problem definition version 3.2:-*
 
-_Design a semiautomatic nuts and bolts sorter which should not exceed the volume of 1ft x 1ft x1ft , should work atleast 4 hrs continuously , should not cross 4000 rupees , should have warranty of atleast 1 year and should have minimum 10V battery._
+_Design a semiautomatic nuts and bolts sorter which should not exceed the volume of 1ft x 1ft x1ft , should work atleast 4 hrs continuously , should not cross 4000 rupees and should weigh between 3kgs and 4kgs._
 
 
 *3.4 Establish Functions*
@@ -56,10 +56,10 @@ _Design a semiautomatic nuts and bolts sorter which should not exceed the volume
 |1.| Sort nuts and bolts based on different sizes |
 |2.| Should indicate number of nuts and bolts |
 |3.| Should indicate completion of process by turning on green light|
-|4.| should indicate working process by turning on red light|
+|4.| Should indicate working process by turning on red light|
 |5.| Should detect other materials|
 
 *Problem definition version 3.3:-*
 
-_Design a semi-automatic nuts and bolts sorting machine which should separate nuts and bolts based on different sizes and should indicate number of nuts and bolts._
+_Design a semi-automatic nuts and bolts sorting machine which should separate nuts and bolts based on different sizes,should indicate number of nuts and bolts, should indicate completion of process by turning on green light , should indicate working process by turning on red light and should detect other materials._
 
