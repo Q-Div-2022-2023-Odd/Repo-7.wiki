@@ -1,4 +1,4 @@
-A:List of functions
+2.1:List of functions
 
 |SL.NO|    Name of the function|
 |  1 | Sort the nuts and bolts|
@@ -7,6 +7,7 @@ A:List of functions
 |  4 | Indicate number of nuts seperated|
 |  5 | Indicate number of bolts seperated|
 
+2.2:Function tree
 
 
 
