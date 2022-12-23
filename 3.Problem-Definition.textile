@@ -60,7 +60,7 @@ _Design a semiautomatic nuts and bolts sorting machine which is light weight ,po
 
 *Problem definition version 3.2:-*
 
-_Design a semiautomatic nuts and bolts sorter which should not exceed the volume of 3ft X 2ft X3ft , should work atleast 1 hr continuously , should not cross 4000 rupees , should have warranty of atleast 1 year and should have minimum 10V battery._
+_Design a semiautomatic nuts and bolts sorter which should not exceed the volume of 1ft x 1ft x1ft , should work atleast 4 hrs continuously , should not cross 4000 rupees , should have warranty of atleast 1 year and should have minimum 10V battery._
 
 
 *3.5 Establish Functions*
