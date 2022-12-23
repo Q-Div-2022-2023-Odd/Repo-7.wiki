@@ -50,8 +50,8 @@ _Design a semiautomatic nuts and bolts sorting machine which is light weight ,po
 *3.4 Identifying constraints*
 
 |Sl.No| Constraints |
-|1.| Dimensions: 3ft X 2ft X 3ft|
-|2.| Duration of working - Min 1 hr|
+|1.| Dimensions: 1ft x 1ft x 1ft|
+|2.| Duration of working - Min 4 hrs|
 |3.| Size of the nuts |
 |4.| size of the bolts |
 |5.| Budget of the model should be within 4000|
