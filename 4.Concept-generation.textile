@@ -22,7 +22,7 @@
 |4|Power supply| Electricity |Generator | Battery |Solar |
 |5|Turn off/on |Push button| Toggle switch | Rotary switch | Automatic |
 |6|Indication after sorting |LED Blink |via sound| Buzzer| Display|
-|7|Motor type |Stepper |Combo |Servo| DC Motor |
+|7|Motor type |Stepper|Combo |Servo| DC Motor |
 
 
 
