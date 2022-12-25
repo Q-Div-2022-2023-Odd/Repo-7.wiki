@@ -27,7 +27,7 @@ B. Justification
 | 1 |Safety|0|It is as safer as datum|
 |    |Ease of use|+|It is easy to use as compared to datum |
 |    |Portability|++|It is very easily movable as compared to datum|
-|    |Use of standard parts |-|Standard material are not used|
+|    |Use of standard parts |-|Standard materials are not used|
 |    |Cost|+|The expenses are less as compared to datum|
 |2|Safety |Datum |As reference|
 | |Ease of use |Datum |As reference|
@@ -36,13 +36,13 @@ B. Justification
 |  |Cost |Datum| As reference|
 |3|Safety |++|It is more safer than datum|
 | |Ease of use|+|It is easy to use as compared to datum|
-| |Portability |+|It is easily movable as compared to datum |
+| |Portability |-|It is not easily movable as compared to datum |
 | |Use of standard parts|+|More standard parts are used as compared to datum|
-|  |Cost|+| The expenses are less as compared to datum|
+|  |Cost|-| The expenses are more as compared to datum|
 |4| Safety|0|It is as safer as datum|
-| |Ease of use |--|Difficult to use as compared to datum |
+| |Ease of use |+|easy to use as compared to datum |
 |  | Portability|+| Easily movable as compared to datum|
-|  |Use of standard parts |--| No standard parts are used|
+|  |Use of standard parts |-| No standard parts are used|
 |  | Cost| 0|It as same expenses as compared to datum|
 
     
