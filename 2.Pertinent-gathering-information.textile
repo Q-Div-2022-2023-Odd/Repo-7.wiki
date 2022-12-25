@@ -2,7 +2,13 @@
 
 _Design a semiautomatic nuts and bolts sorter machine which is able to sort nuts and bolts according to their respective sizes. It should be portable , light weight, user friendly and cost of the model should not exceed 4000 rupees._
 
+*_INTRODUCTION ABOUT THE MODEL:_*
 
+_We all have that one drawer or box full of random hardware. It is necessary to separate those random fasteners in order to use those in a fast way. So we have designed a nut and bolt sorter which can separate nuts and bolts according to their sizes._
+
+*_DESCRIPTION ABOUT THE MODEL:_*
+
+Things and mechanisms used in our model are given in the below box.
 
 *Table 1.Information collected by various sources*
 
@@ -11,9 +17,38 @@ _Design a semiautomatic nuts and bolts sorter machine which is able to sort nuts
 |1.|   DC motor | It converts electrical energy into mechanical energy|https://youtu.be/0Vmengo2Xw0|
 |2.| Photoelectric sensor | Detects passing / counting |https://youtu.be/BWLArHi-my4|
 |3.|LED light | Indicates completion of process| https://youtu.be/NUR9tebFDRc|
-|4.| Battery| Stores chemical energy and converts it into electrical energy|https://youtu.be/9OVtk6G2TnQ|
-|5.|Switch | Turn off/on |https://youtu.be/I7CYfIXF8OY|
-|6.|Slider-crank mechanism| Converts rotational motion into straight line motion|https://youtube.com/shorts/RFaLPuKkyAE?feature=share|
-|7.|Rack and pinion gear| Converts rotational motion into linear motion|https://youtube.com/shorts/-RK_iuu6-Dg?feature=share|
-|8.|Chain drive mechanism| Uses chains to transfer power from one place to another|https://youtube.com/shorts/MsCYaTDbZsI?feature=share|
-|9.|Adopter | Supplies power to the machine|https://youtu.be/yTiYiO34RRA|
+|4.|Switch | Turn off/on |https://youtu.be/I7CYfIXF8OY|
+|5.|Slider-crank mechanism| Converts rotational motion into straight line motion|https://youtube.com/shorts/RFaLPuKkyAE?feature=share|
+|6.|Rack and pinion gear| Converts rotational motion into linear motion|https://youtube.com/shorts/-RK_iuu6-Dg?feature=share|
+|7.|Chain drive mechanism| Uses chains to transfer power from one place to another|https://youtube.com/shorts/MsCYaTDbZsI?feature=share|
+|8.|Adopter | Supplies power to the machine|https://youtu.be/yTiYiO34RRA|
+
+
+*_Things used in our model are slider, acrylic and foam sheets, Photoelectric sensor, adopter, LED bulbs, DC motor, buzzer, angled blockers made up of bent aluminium sheets, chains and containers to collect separated nuts and bolts._*
+
+_1.SLIDER:_ *Slider is used as push, pull or position equipment.*
+
+_2.ACRYLIC AND FOAM SHEETS:_ *Used to build the model.*
+
+_3.PHOTOELECTRIC SENSOR:_ *Photoelectric sensors are used in counting total number of nuts and bolts separated. They can also detect other materials.*
+
+_4.ADOPTER:_ *Supplies power to run the machine.*
+
+_5.LED BULBS:_*To indicate working process and completion process._
+
+_6.BUZZER:_ *To indicate other materials.*
+
+_7.ANGLED BLOCKERS:_ *These blockers block the bigger nuts and bolts and allows the passage of smaller nuts and bolts.*
+
+_8.CHAINS:_ *Chains are pulled to push the mixture of fasteners.*
+
+
+*_Mechanisms used in our model are Chain-drive mechanism and Slider-crank mechanism._*
+
+_1.CHAIN-DRIVE MECHANISM:_ *Chain drive is a type of mechanical power transmission system that uses chains to transfer power from one place to another. Most often, the power is conveyed by a roller chain, known as the drive chain or transmission chain, passing over a sprocket gear, with the teeth of the gear meshing with the holes in the links of the chain. The gear is turned, and this pulls the chain putting mechanical force into the system.*
+
+_2.SLIDER-CRANK MECHANISM:_ *Slider-crank mechanism converts rotary motion to straight line motion.*
+
+*_HOW DOES OUR MODEL WORK?_*
+
+*Nuts and bolts are poured into a distribution system at the top of the mechanism. Chains are connected to distribution system. Here chains use _Chain-drive mechanism_ to push the nuts and bolts. Then fasteners use _Slider-crank mechanism_ to slide down the inclined plane where their fall is interrupted by a series of angled blockers made up of bent aluminium sheet metal. Each blocker is specifically mounted such that they allow smaller fasteners to slide underneath and direct the fall of larger pieces and holes cut in the sides of acrylic and foam sheets. These holes direct the fall of the nuts and bolts into one of the collection bins. Two bins are for the bolts and two bins are for nuts.*   
