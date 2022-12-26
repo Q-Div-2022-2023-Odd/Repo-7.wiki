@@ -40,7 +40,7 @@ B. Justification
 | |Use of standard parts|+|More standard parts are used as compared to datum|
 |  |Cost|-| The expenses are more as compared to datum|
 |4| Safety|0|It is as safer as datum|
-| |Ease of use |+|easy to use as compared to datum |
+| |Ease of use |+|Easy to use as compared to datum |
 |  | Portability|+| Easily movable as compared to datum|
 |  |Use of standard parts |-| No standard parts are used|
 |  | Cost| 0|It as same expenses as compared to datum|
