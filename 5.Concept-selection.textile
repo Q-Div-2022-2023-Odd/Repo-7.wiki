@@ -2,48 +2,43 @@ A. Pugh Chart
 
 Assign weights to the objectives 
 
-|portability| weights|
-|Safety|9|
+|Objectives| weights|
+|Cost|6|
 |Portability|5|
-|Use of standard parts|4|
-|cost|6|
+|User friendly|4|
+|Semi automatic|8|
 
 Pugh chart for the 4 alternatives design shown in figure
 
 |Design Objectives| Weights| Design 1|Design 2|Design 3| Design 4|
-|Safety|9|0|Datum|++|0|
-|Ease of use|8|+|Datum|+|+|
-|Portability|5|++|Datum|-|+|
-|Use of standard parts|4|-|Datum|+|-|
-|Cost|6|+|Datum|-|0|
-|Score(+)|   |24|0|41|4|
-|Score(-) |  |4|0|11|13|
-|Total| |20|0|30|9| 
+|Cost|6|+|Datum|-|++|
+|Portability|5|+|Datum|+|+|
+|User friendly|7|+|Datum|+|-|
+|Semi automatic|8|0|Datum|++|+|
+|Score(+)|   |18|0|28|25|
+|Score(-) |  |0|0|6|7|
+|Total| |18|0|22|18| 
 
 
 B. Justification 
 
 |Design No |Objective| Score allocated | Justification for the score|
-| 1 |Safety|0|It is as safer as datum|
-|    |Ease of use|+|It is easy to use as compared to datum |
-|    |Portability|++|It is very easily movable as compared to datum|
-|    |Use of standard parts |-|Standard materials are not used|
-|    |Cost|+|The expenses are less as compared to datum|
-|2|Safety |Datum |As reference|
-| |Ease of use |Datum |As reference|
-|  |Portability | Datum| As reference|
-|  |Use of standard parts |Datum| As reference|
-|  |Cost |Datum| As reference|
-|3|Safety |++|It is more safer than datum|
-| |Ease of use|+|It is easy to use as compared to datum|
-| |Portability |-|It is not easily movable as compared to datum |
-| |Use of standard parts|+|More standard parts are used as compared to datum|
-|  |Cost|-| The expenses are more as compared to datum|
-|4| Safety|0|It is as safer as datum|
-| |Ease of use |+|Easy to use as compared to datum |
+| 1 |Cost|+|The expenses are less as compared to datum|
+|    |Portability|+|It is very easily movable as compared to datum |
+|    |User friendly |+|it is easy to use as compared to datum|
+|    |Semiautomatic|0|it is semiautomatic as datum|
+|2|Cost |Datum |As reference|
+| |portability |Datum |As reference|
+|  |user friendly | Datum| As reference|
+|  |Semiautomatic |Datum| As reference|
+|3|Cost |-|The expenses are more as compared to datum|
+| |Portability |+|It is easily movable as compared to datum |
+| |user friendly|+|easy to use as compared to datum|
+|  |semiautomatic|++| it is much more semiautomatic as compared to datum|
+|4| cost|++|the expenses are much less as compared to datum|
 |  | Portability|+| Easily movable as compared to datum|
-|  |Use of standard parts |-| No standard parts are used|
-|  | Cost| 0|It as same expenses as compared to datum|
+|  |User friendly |-| it is not user friendly as compared to datum|
+|  | semiautomatic| +|It is more semiautomatic as compared to datum|
 
     
 
