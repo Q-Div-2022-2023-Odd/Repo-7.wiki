@@ -2,7 +2,7 @@ A. Pugh Chart
 
 Assign weights to the objectives 
 
-|Objectives | weights|
+|portability| weights|
 |Safety|9|
 |Portability|5|
 |Use of standard parts|4|
