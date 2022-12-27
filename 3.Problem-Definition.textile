@@ -1,6 +1,6 @@
 **Need statement:**
 
-_Design a semiautomatic nuts and bolts sorter machine which is able to sort nuts and bolts according to their respective sizes. It should be portable , light weight, user friendly and cost of the model should not exceed 4000 rupees._
+_SC hardware industry needs an automatic Nuts and Bolts sorter depending on dimension , weight etc._
  
 
 *3.1 Question and answer*
