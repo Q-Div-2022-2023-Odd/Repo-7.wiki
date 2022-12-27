@@ -40,6 +40,29 @@ B. Justification
 |  |User friendly |-| it is not user friendly as compared to datum|
 |  | semiautomatic| +|It is more semiautomatic as compared to datum|
 
+Product architecture
+
+|Subsystem 1|Subsystem 2|Subsystem 3|subsystem 4|
+|Spatial|  |  |  |
+|Data|  |yes |yes|
+|Material |yes|  | |
+
+|Subsystem 2| Subsystem 1|Subsystem 4|Subsystem 3|
+|Spatial| | | |
+|Data| | yes |yes|
+|Material| Yes | | |
+
+|Subsystem 3| Subsystem 1 | Subsystem 3 | Subsystem 4 |
+|Spatial| | | |
+|Data| yes| yes| yes|
+|Material| | | |
+
+|Subsystem 4| Subsystem 1| Subsystem 2| Subsystem 3|
+|Spatial|  |  |  |
+|Data| yes| yes| yes |
+|Material| | | |
+
+
     
 
 
