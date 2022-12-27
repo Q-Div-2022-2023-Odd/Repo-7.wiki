@@ -61,5 +61,5 @@ _Design a semiautomatic nuts and bolts sorter which should not exceed the volume
 
 *Problem definition version 3.3:-*
 
-_Design a semi-automatic nuts and bolts sorting machine which should separate nuts and bolts based on different sizes,should indicate number of nuts and bolts, should indicate completion of process by turning on green light , should indicate working process by turning on red light_
+_Design a semi-automatic nuts and bolts sorting machine which should separate nuts and bolts based on different sizes, should indicate number of nuts and bolts, should indicate completion of process by turning on green light , should indicate working process by turning on red light_
 
