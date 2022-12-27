@@ -36,11 +36,9 @@ Things and mechanisms used in our model are given in the below box.
 
 *_5.LED BULBS :_* _To indicate working process and completion process._
 
-*_6.BUZZER :_* _To indicate other materials._
+*_6.ANGLED BLOCKERS :_* _These blockers block the bigger nuts and bolts and allows the passage of smaller nuts and bolts._
 
-*_7.ANGLED BLOCKERS :_* _These blockers block the bigger nuts and bolts and allows the passage of smaller nuts and bolts._
-
-*_8.CHAINS :_* _Chains are pulled to push the mixture of fasteners._
+*_7.CHAINS :_* _Chains are pulled to push the mixture of fasteners._
 
 
 *** *_Mechanisms used in our model are Chain-drive mechanism and Slider-crank mechanism._*
