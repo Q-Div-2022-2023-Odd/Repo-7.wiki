@@ -47,7 +47,7 @@ _Design a semiautomatic nuts and bolts sorting machine which is portable, user f
 
 *Problem definition version 3.2:-*
 
-_Design a semiautomatic nuts and bolts sorter which should not exceed the volume of 1ft x 1ft x1ft , should work atleast 4 hrs continuously , should not cross 4000 rupees and should weigh between 3kgs and 4kgs._
+_Design a semiautomatic nuts and bolts sorter which is portable, user friendly, should work on adopter should not exceed the volume of 1ft x 1ft x1ft , should work atleast 4 hrs continuously , should not cross 4000 rupees and should weigh between 3kgs and 4kgs._
 
 
 *3.4 Establish Functions*
