@@ -12,7 +12,7 @@ Torque=force*radius
       =1409.82
 Factor of safety = 1.5
 Torque final = 1409.82 * 1.5
-             =21114.74 g-cm
+             =2114.74 g-cm
              =2.11 kg-cm
 rpm of motor is = 60 rpm
 
