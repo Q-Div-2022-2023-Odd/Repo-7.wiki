@@ -1,6 +1,6 @@
 a. Motor selection
 Density of acrylic sheet = 1.18 g/cm^3
-Volume of pillar = 121.92 cm^3
+Volume = 121.92 cm^3
 Mass = density*volume
      =1.18*121.92
      =143.86g
