@@ -1,4 +1,4 @@
-a. Motor selection 
+*A) Motor selection :*
 Density of acrylic sheet = 1.18 g/cm^3
 Volume = 121.92 cm^3
 Mass = density*volume
@@ -15,10 +15,11 @@ Torque final = 1409.82 * 1.5
              =2114.74 g-cm
              =2.11 kg-cm
 Hence 60 rpm of motor is selected.
-b. Adapter selection :
+
+*b) Adapter selection:*
  Stall current for DC motor = 1200 mA
  Factor of safety = 1.5
  Stall current * Factor of safety = 1200 * 1.5
                                   =1800 mA = 1.8A = 2A
-Hence the adapter of 12V and 2A is selected.
+ Hence the adapter of 12V and 2A is selected.
 
