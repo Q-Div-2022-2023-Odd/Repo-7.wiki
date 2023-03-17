@@ -1,10 +1,10 @@
 *** *_NEED STATEMENT:_*
 
-_SC hardware industry needs an automatic Nuts and Bolts sorter depending on dimension , weight etc._
+_SC hardware industry needs an automatic Nuts sorter depending on dimension , weight etc._
 
 *** *_INTRODUCTION ABOUT THE MODEL:_*
 
-_We all have that one drawer or box full of random hardware. It is necessary to separate those random fasteners in order to use those in a fast way. So we have designed a nut and bolt sorter which can separate nuts and bolts according to their sizes._
+_We all have that one drawer or box full of random hardware. It is necessary to separate those random fasteners in order to use those in a fast way. So we have designed a nut sorter which can separate nuts according to their sizes._
 
 *** *_DESCRIPTION ABOUT THE MODEL:_*
 
@@ -14,42 +14,37 @@ Things and mechanisms used in our model are given in the below box.
 
 |SL.NO| Components or parts used |Mechanisms / Working priciple identified| Links|
 |     | Electronics /Mechanical |                                 |                                |
-|1.|   DC motor | It converts electrical energy into mechanical energy|https://youtu.be/0Vmengo2Xw0|
-|2.| Photoelectric sensor | Detects passing / counting |https://youtu.be/BWLArHi-my4|
-|3.|LED light | Indicates completion of process| https://youtu.be/NUR9tebFDRc|
-|4.|Switch | Turn off/on |https://youtu.be/I7CYfIXF8OY|
-|5.|Slider-crank mechanism| Converts rotational motion into straight line motion|https://youtube.com/shorts/RFaLPuKkyAE?feature=share|
-|6.|Rack and pinion gear| Converts rotational motion into linear motion|https://youtube.com/shorts/-RK_iuu6-Dg?feature=share|
-|7.|Chain drive mechanism| Uses chains to transfer power from one place to another|https://youtube.com/shorts/MsCYaTDbZsI?feature=share|
-|8.|Adopter | Supplies power to the machine|https://youtu.be/yTiYiO34RRA|
+|1.| DC motor | It converts electrical energy into mechanical energy|https://youtu.be/0Vmengo2Xw0|
+|2.| IR sensor | Detects obstacle |https://youtu.be/BWLArHi-my4|
+|3.|Switch | Turn off/on |https://youtu.be/I7CYfIXF8OY|
+|4.|Crank-rocker mechanism| Converts rotational motion into straight line motion|https://youtube.com/shorts/RFaLPuKkyAE?feature=share|
+|5.|Adopter | Supplies power to the machine|https://youtu.be/yTiYiO34RRA|
+|6.|Mesh |Separates different sized nuts|     |
 
+*** *_Things used in our model are mesh, foam sheet, IR sensor, adopter, 2 DC motors, nuts, bolts, L-channel, U-clamps and L-clamps._*
 
-*** *_Things used in our model are slider, acrylic and foam sheets, Photoelectric sensor, adopter, LED bulbs, DC motor, buzzer, angled blockers made up of bent aluminium sheets, chains and containers to collect separated nuts and bolts._*
+*_1.MESH :_* _Mesh is used to separate nuts based on different sizes._
 
-*_1.SLIDER :_* _Slider is used as push, pull or position equipment._
+*_2.FOAM SHEETS :_* _Used to build the model._
 
-*_2.ACRYLIC AND FOAM SHEETS :_* _Used to build the model._
-
-*_3.PHOTOELECTRIC SENSOR :_* _Photoelectric sensors are used in counting total number of nuts and bolts separated. They can also detect other materials._
+*_3.IR SENSOR :_* _IR sensor is used to detect the obstacle. When the IR sensor detects the obstacle, the machine stops and starts working again when the obstacle is removed._
 
 *_4.ADOPTER :_* _Supplies power to run the machine._
 
-*_5.LED BULBS :_* _To indicate working process and completion process._
+*_5.DC MOTORS :_* _Converts electrical energy into mechanical energy ._
 
-*_6.ANGLED BLOCKERS :_* _These blockers block the bigger nuts and bolts and allows the passage of smaller nuts and bolts._
+*_6.L-CHANEL :_* _These L-chanels are used to cover all the four sides of mesh and prevents falling of nuts out of the mesh._
 
-*_7.CHAINS :_* _Chains are pulled to push the mixture of fasteners._
+*_7.L-clamps, U-clamps ,nuts and bolts :_* _Used to join the different parts._
 
 
-*** *_Mechanisms used in our model are Chain-drive mechanism and Slider-crank mechanism._*
+*** *_Mechanism used in our model is Crank-rocker mechanism._*
 
-*_1.CHAIN-DRIVE MECHANISM :_* _Chain drive is a type of mechanical power transmission system that uses chains to transfer power from one place to another. Most often, the power is conveyed by a roller chain, known as the drive chain or transmission chain, passing over a sprocket gear, with the teeth of the gear meshing with the holes in the links of the chain. The gear is turned, and this pulls the chain putting mechanical force into the system._
-
-*_2.SLIDER-CRANK MECHANISM :_* _Slider-crank mechanism converts rotary motion to straight line motion._
+*_1.CRANK-ROCKER MECHANISM :_* _In crank-rocker mechanism, the rocker oscillates between two limiting angles. In general, the crank is the input and rocker is the output._
 
 *** *_HOW DOES OUR MODEL WORK?_*
 
-*Nuts and bolts are poured into a distribution system at the top of the mechanism. Chains are connected to distribution system. Here chains use _Chain-drive mechanism_ to push the nuts and bolts. Then fasteners use _Slider-crank mechanism_ to slide down the inclined plane where their fall is interrupted by a series of angled blockers made up of bent aluminium sheet metal. Each blocker is specifically mounted such that they allow smaller fasteners to slide underneath and direct the fall of larger pieces and holes cut in the sides of acrylic and foam sheets. These holes direct the fall of the nuts and bolts into one of the collection bins. Two bins are for the bolts and two bins are for nuts. When the process is going on red light will turn on and when the process is completed green light will turn on. After the sorting of nuts and bolts, total number of nuts and bolts are displayed.*  
+*We have put 2 different sized mesh which separates 3 diffrent sized nuts. Different sized nuts are poured into a large mesh at the top of the mechanism. The large sized nuts settle on the top mesh, the nuts smaller than that come down and settle on the 2nd mesh and atlast smaller nuts pass through the 2nd mesh and fall in the container. Here, we have used crank-rocker mechanism at 2 sides. Two dc motors are used. A larger crank-rocker mechanism used to push and pull the large mesh and smaller crank-rocker mechanism used to push and pull the smaller mesh. Each mechanism has one dc motor for its working. An IR sensor is used to detect the obstacle. When the IR sensor detects the obstacle , the machine stops working and again starts working when the obstacle is removed. *  
 
 *** *_SCOPE FOR THE MODEL_*
-_Particularly in the automotive mechanical industries which are the manufacturer of nuts and bolts. There is need to design a system that recognised the nuts and bolts. The main aim of this study to develop a system to recognise the difference in nuts and bolts for their separation. For the processing of this system,the input is the normalised image of nuts and bolts with its size and dimensions and it can be used for the detection._ 
+_Particularly in the automotive mechanical industries which are the manufacturer of nuts and bolts. There is need to design a system that seperates the nuts and bolts. The main aim of this study to develop a system to recognise the difference in nuts and bolts for their separation. For the processing of this system, the input is the normalised image of nuts and bolts with its size and dimensions and it can be used for the detection._ 
