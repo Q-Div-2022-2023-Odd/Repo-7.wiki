@@ -1,6 +1,6 @@
 **Need statement:**
 
-_SC hardware industry needs an automatic Nuts and Bolts sorter depending on dimension , weight etc._
+_SC hardware industry needs an automatic Nuts sorter depending on dimension , weight etc._
  
 
 *3.1 Question and answer*
@@ -16,7 +16,7 @@ _SC hardware industry needs an automatic Nuts and Bolts sorter depending on dime
 |8.|Should the machine be user friendly? | Yes  |Objective |
 |9.|In which way power should be supplied to the machine?|Adapter| Objective |
 |10.| What should be the budget of the model?| 4000 rupees | Constraint |
-|11.|What all materials should be used in the model?| Acrylic and foam sheet| Objective |
+|11.|What all materials should be used in the model?| foam sheet| Objective |
 
 
 *3.2 Identifying Client's Objectives*
