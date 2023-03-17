@@ -6,25 +6,23 @@ _SC hardware industry needs an automatic Nuts and Bolts sorter depending on dime
 *3.1 Question and answer*
 
 |Sl.No|     Questions     |   Answer   | Objective/Function/Constraint   |
-|  1. |What should be the size of the model?                  |Dimensions: 1ft x 1ft x 1ft         |   Constraint |
-|  2.|What should be the duration of model working?           |Minimum 4 hrs                         |  Constraint  |
-|  3.|What are the things you need to separate via model?     |Nuts and bolts | Objective |
-|4.|What should be the size of the nuts?|5mm and 10mm|  Constraint |
-|5.|What should be the size of the bolts?|10mm and 20mm|Constraint|
-|6.|What should be the weight of the machine| 3kg to 4kg| Constraint |
-|7.| Should the machine be automatic or manual?|Semiautomatic| Objective |
-|8.| should the machine be fixed or portable?| Portable | Objective|
-|9.|Should the machine be user friendly? | Yes  |Objective |
-|10.|In which way power should be supplied to the machine?|Adopter| Objective |
-|11.| What should be the budget of the model?| 4000 rupees | Constraint |
-|12.|What else specialization you need ? |Should indicate number of nuts and bolts| Function|
-|13.|What all materials should be used in the model?| Acrylic and foam sheet| Objective |
+|1.|What should be the size of the model?                  |Dimensions: 1ft x 1ft x 1ft         |   Constraint |
+|2.|What should be the duration of model working?           |Minimum 4 hrs                         |  Constraint  |
+|3.|What are the things you need to separate via model?     |Nuts | Objective |
+|4.|What should be the size of the nuts?|6mm,4mm,2mm|  Constraint |
+|5.|What should be the weight of the machine| 2.5kg to 3kg| Constraint |
+|6.| Should the machine be automatic or manual?|Semiautomatic| Objective |
+|7.| should the machine be fixed or portable?| Portable | Objective|
+|8.|Should the machine be user friendly? | Yes  |Objective |
+|9.|In which way power should be supplied to the machine?|Adapter| Objective |
+|10.| What should be the budget of the model?| 4000 rupees | Constraint |
+|11.|What all materials should be used in the model?| Acrylic and foam sheet| Objective |
 
 
 *3.2 Identifying Client's Objectives*
 
 | Sl.No| Objectives|
-|1.| Machine should separate nuts and bolts|
+|1.| Machine should separate nuts|
 |2.| Machine should be semiautomatic|
 |3.| Machine should be portable |
 |4.| Machine should be user friendly |
@@ -33,7 +31,7 @@ _SC hardware industry needs an automatic Nuts and Bolts sorter depending on dime
 
 *Problem definition version 3.1:-*
 
-_Design a semiautomatic nuts and bolts sorting machine which is portable, user friendly and should work on adopter._
+_Design a semiautomatic nuts sorting machine which is portable, user friendly and should work on adopter._
 
 *3.3 Identifying constraints*
 
@@ -41,25 +39,21 @@ _Design a semiautomatic nuts and bolts sorting machine which is portable, user f
 |1.| Dimensions: 1ft x 1ft x 1ft|
 |2.| Duration of working - Min 4 hrs|
 |3.| Size of the nuts |
-|4.| Size of the bolts |
-|5.| Budget of the model should be within 4000|
-|6.| Weight of the machine|
+|4.| Budget of the model should be within 4000|
+|5.| Weight of the machine|
 
 *Problem definition version 3.2:-*
 
-_Design a semiautomatic nuts and bolts sorter which is portable, user friendly, should work on adopter should not exceed the volume of 1ft x 1ft x1ft , should work atleast 4 hrs continuously , should not cross 4000 rupees and should weigh between 3kgs and 4kgs._
+_Design a semiautomatic nuts sorter which is portable, user friendly, should work on adopter should not exceed the volume of 1ft x 1ft x1ft , should work atleast 4 hrs continuously , should not cross 4000 rupees and should weigh between 2.5kg to 3kg._
 
 
 *3.4 Establish Functions*
 
 |Sl.No| Functions |
-|1.| Sort nuts and bolts based on different sizes |
-|2.| Should indicate number of nuts and bolts |
-|3.| Should indicate completion of process by turning on green light|
-|4.| Should indicate working process by turning on red light|
+|1.| Sort nuts based on different sizes |
+|2.| Should sense the obstacle by IR sensor |
 
 
 *Problem definition version 3.3:-*
 
-_Design a semi-automatic nuts and bolts sorting machine which should separate nuts and bolts based on different sizes, should indicate number of nuts and bolts, should indicate completion of process by turning on green light , should indicate working process by turning on red light_
-
+_Design a portable Nut sorter machine which can separate nuts of different sizes ,it should have a power button to switch on the machine and it's speed should be controlled by human being. Machine should be designed in such a way that it's dimensions should not exceed 1x1x1 feet and it's weight should be approximately 2500 grams. The cost should not exceed 4000 rupees. It should work based on IR sensor in such a way that, machine should stop working when the IR sensor detects an obstacle and should work again when the obstacle is removed._   
