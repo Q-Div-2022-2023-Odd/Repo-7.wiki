@@ -17,7 +17,8 @@ _SC hardware industry needs an automatic Nuts sorter depending on dimension , we
 |9.|In which way power should be supplied to the machine?|Adapter| Objective |
 |10.| What should be the budget of the model?| 4000 rupees | Constraint |
 |11.|What all materials should be used in the model?| foam sheet| Objective |
-
+|12.|How should the machine stop working?| Turn on/off of adapter or based on IR sensor| Function|
+|13.| How should machine sort the nuts?| Through mesh| Function|
 
 *3.2 Identifying Client's Objectives*
 
