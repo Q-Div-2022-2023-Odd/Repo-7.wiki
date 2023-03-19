@@ -18,10 +18,10 @@ Things and mechanisms used in our model are given in the below box.
 |2.| IR sensor | Detects obstacle |https://youtu.be/BWLArHi-my4|
 |3.|Switch | Turn off/on |https://youtu.be/I7CYfIXF8OY|
 |4.|Crank-rocker mechanism| Converts rotational motion into straight line motion|https://youtube.com/shorts/RFaLPuKkyAE?feature=share|
-|5.|Adopter | Supplies power to the machine|https://youtu.be/yTiYiO34RRA|
+|5.|Adaptor | Supplies power to the machine|https://youtu.be/yTiYiO34RRA|
 |6.|Mesh |Separates different sized nuts|     |
 
-*** *_Things used in our model are mesh, foam sheet, IR sensor, adopter, 2 DC motors, nuts, bolts, L-channel, U-clamps and L-clamps._*
+*** *_Things used in our model are mesh, foam sheet, IR sensor, adaptor, 2 DC motors, nuts, bolts, L-channel, U-clamps and L-clamps._*
 
 *_1.MESH :_* _Mesh is used to separate nuts based on different sizes._
 
@@ -29,7 +29,7 @@ Things and mechanisms used in our model are given in the below box.
 
 *_3.IR SENSOR :_* _IR sensor is used to detect the obstacle. When the IR sensor detects the obstacle, the machine stops and starts working again when the obstacle is removed._
 
-*_4.ADOPTER :_* _Supplies power to run the machine._
+*_4.ADAPTOR :_* _Supplies power to run the machine._
 
 *_5.DC MOTORS :_* _Converts electrical energy into mechanical energy ._
 
